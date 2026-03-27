@@ -1,0 +1,99 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+
+  /* 🔥 Unique Gradient (Premium Look) */
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #ffffff;
+  letter-spacing: 1px;
+}
+
+/* Grid */
+#products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Card */
+.card {
+  background: #ffffff;
+  padding: 15px;
+  width: 220px;
+  text-align: center;
+  border-radius: 12px;
+
+  /* 🔥 Darker Shadow */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  transition: 0.3s ease;
+}
+
+/* 🔥 Card Hover */
+.card:hover {
+  transform: translateY(-12px) scale(1.04);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+/* Image */
+.card img {
+  width: 140px;   /* pehle 100px tha */
+  height: 140px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+/* Title */
+.card h4 {
+  font-size: 14px;
+  color: #222;
+}
+
+/* Price */
+.card p {
+  font-weight: bold;
+  color: #27ae60;
+}
+
+button {
+  background: #1f2937; /* soft dark */
+  color: white;
+  padding: 10px 14px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* 🔥 Hover Effect */
+button:hover {
+  background: white;
+  color: black;
+  border: 2px solid black;
+  transform: translateY(-3px);
+}
+
+/* 🔥 Page Load Animation */
+/* 🔥 Page Load Animation */
+body {
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* 🔥 Keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
